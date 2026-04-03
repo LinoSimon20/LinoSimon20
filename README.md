@@ -48,10 +48,15 @@
 
 </div>
 
-
-
 ## 📌 Proyectos destacados
 - 🗂️ Sistema de horarios academicos
+
+<div align="center">
+
+[![AcadSchSys](https://img.shields.io/badge/Acad_Sche%20sys-Repo-2ea44f?style=for-the-badge&logo=python&logoColor=blue)](https://github.com/LinoSimon20/academic-schedule-system.git)
+
+</div>
+
 - 🔐 Aprendizaje Linux en 15 semanas (En curso...) 
 
 <div align="center">
@@ -63,12 +68,9 @@
 ## 📫 Contáctame
 - GitHub: https://github.com/LinoSimon20
 - Email: linosimon.s20@gmail.com
+
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LinoSimon20&show_icons=true&theme=radical)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LinoSimon20&layout=compact)
-
-![Typing SVG](https://readme-typing-svg.herokuapp.com?color=008000&lines=Gracias+por+visitar+mi+perfil;ten+un+maravilloso+dia!!)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?color=008000&lines=Gracias+por+visitar+mi+perfil;Ten+un+maravilloso+dia!!)
 
 </div>
