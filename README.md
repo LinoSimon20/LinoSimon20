@@ -17,19 +17,22 @@
 - 🌱 Aprendiendo: Python avanzado, Scripting y Ciberseguridad.
 - ⚡ Dato curioso: me gusta optimizar redes WiFi y automatizar procesos😄
 
-## ⚙️ Tecnologias Aprendidas
+## ⚙️ Stack Tecnológico
+
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
-## 🗒️ Editores de Texto
+### 🗒️ Editores de Código
+
 <div align="center">
 
 ![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
@@ -40,7 +43,8 @@
 
 </div>
 
-## 🐧 Sistemas Operativos
+### 🐧 Sistemas Operativos
+
 <div align="center">
 
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
@@ -53,7 +57,15 @@
 
 <div align="center">
 
-[![AcadSchSys](https://img.shields.io/badge/Acad_Sche%20sys-Repo-2ea44f?style=for-the-badge&logo=python&logoColor=blue)](https://github.com/LinoSimon20/academic-schedule-system.git)
+[![AcadSchSys](https://img.shields.io/badge/Acad_Sche%20sys-Repo-2ea44f?style=for-the-badge&logo=python&logoColor=white)](https://github.com/LinoSimon20/academic-schedule-system.git)
+
+</div>
+
+- 🤖 Bot de telegram
+
+<div align="center">
+  
+[![ElChasquiBot](https://img.shields.io/badge/ElChasquiBot%20-Repo-2ea44f?style=for-the-badge&logo=robotframework&logoColor=white)](https://github.com/LinoSimon20/ElChasquiBot.git)
 
 </div>
 
